@@ -247,27 +247,33 @@ DELETE /api/v1/tasks/:id/tags/:tagId - Удалить тег из задачи
 
 ## 🚀 Быстрый старт
 
+**📖 Читайте [GETTING_STARTED.md](./GETTING_STARTED.md) для детального пошагового руководства!**
+
 ### Prerequisites
 
 - **Go 1.21+**: [Download](https://go.dev/dl/)
 - **Docker & Docker Compose**: [Download](https://www.docker.com/products/docker-desktop)
 - **Make** (опционально): Для запуска команд из Makefile
 
-### 1. Clone Repository
+### Quick Setup
 
 ```bash
+# 1. Перейдите в папку проекта
 cd stage-1-rest-api
-```
 
-### 2. Setup Environment
-
-```bash
-# Копируем пример конфигурации
+# 2. Скопируйте .env.example в .env
 cp .env.example .env
 
-# Редактируем .env (при необходимости)
-# Дефолтные значения подходят для локальной разработки
+# 3. Запустите PostgreSQL
+make docker-up
+
+# 4. Установите зависимости
+make deps
+
+# 5. Следуйте инструкциям в GETTING_STARTED.md
 ```
+
+**⚠️ Обратите внимание:** Starter kit содержит структуру проекта и файлы с TODO комментариями. Вам нужно реализовать логику, следуя инструкциям в [GETTING_STARTED.md](./GETTING_STARTED.md).
 
 ### 3. Start Dependencies
 
